@@ -5,6 +5,12 @@ terraform {
       version = "4.42.0"
     }
   }
+  backend "azurerm" {
+    resource_group_name  = "sunday25augrg"
+    storage_account_name = "sunday25augstg"
+    container_name       = "sunday25augcntr"
+    key                  = "dev.terraform.tfstate"
+  }
 }
 
 provider "azurerm" {
